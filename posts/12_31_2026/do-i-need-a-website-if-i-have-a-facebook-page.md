@@ -22,11 +22,11 @@ seo:
   noindex: false
 ---
 
-I build websites for a living, so you might expect me to say yes. **If Facebook keeps you booked and your customers can easily find what they need, I’d save the money for now.**
+I build websites for a living, so you might expect me to say yes. 
 
 But there’s one thing I’d check before you decide. What happens after someone recommends your business?
 
-## A neighbor just tagged you in a Facebook group
+## Your neighbor just tagged you in a Facebook group
 
 Say I live in Troy and I’m looking for someone to pour a concrete patio. I ask around in a local Facebook group, and three people recommend the same contractor in Libby.
 
